@@ -1,0 +1,1 @@
+All documentation in this wiki is protected by the same license as the source code. For more information see the `LICENSE` file in the root of the repository
